@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Content Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📅 Content Planner</h1>
+
+<div class="form">
+
+<input type="text" id="idea" placeholder="Content Idea">
+
+<select id="platform">
+<option>Instagram</option>
+<option>YouTube</option>
+<option>Pinterest</option>
+<option>LinkedIn</option>
+</select>
+
+<select id="type">
+<option>Reel</option>
+<option>Post</option>
+<option>Story</option>
+</select>
+
+<input type="date" id="date">
+
+<button onclick="addTask()">Add</button>
+
+</div>
+
+<input type="text" id="search" placeholder="Search..." onkeyup="searchTask()">
+
+<div id="taskList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
